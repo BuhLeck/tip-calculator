@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Tip Calculator</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <div class="calculator">
+            <h1>Tip Calculator</h1>
+
+            <div class="input-group">
+                <label for="bill">Bill Amount</label>
+                <input type="number" id="bill" placeholder="0.00" />
+            </div>
+
+            <div class="input-group">
+                <label>Tip Percentage</label>
+                <div class="tip-buttons">
+                    <button class="tip-btn" data-tip="10">10%</button>
+                    <button class="tip-btn" data-tip="15">15%</button>
+                    <button class="tip-btn" data-tip="18">18%</button>
+                    <button class="tip-btn" data-tip="20">20%</button>
+                    <button class="tip-btn" data-tip="25">25%</button>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="split-toggle" />
+                    Splitting with others?
+                </label>
+            </div>
+
+            <div class="split-section" id="split-section">
+                <div class="input-group">
+                    <label for="people">Number of People</label>
+                    <input type="number" id="people" placeholder="2" min="2" />
+                </div>
+            </div>
+
+            <div class="results">
+                <div class="result-row highlight">
+                    <span>Tip Amount</span>
+                    <span id="tip-amount">$0.00</span>
+                </div>
+                <div class="result-row">
+                    <span>Total</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <div class="result-row" id="per-person-row">
+                    <span>Per Person</span>
+                    <span id="per-person">$0.00</span>
+                </div>
+            </div>
+
+            <button id="reset-btn">Reset</button>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
